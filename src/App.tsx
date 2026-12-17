@@ -8,6 +8,7 @@ import { Header } from './components/Header';
 import { CalculatorPanel } from './components/CalculatorPanel';
 import { CurrencyPanel } from './components/CurrencyPanel';
 import { HistoryDrawer, type HistoryEntry } from './components/HistoryDrawer';
+import { OfflineIndicator } from './components/OfflineIndicator';
 import { DICTIONARY, type Language } from './utils/i18n';
 import { formatDisplayNumber, type AngleMode } from './utils/mathEngine';
 import {
@@ -103,13 +104,17 @@ export default function App() {
   });
   const [isRefreshingRates, setIsRefreshingRates] = useState(false);
 
-  // Sync theme class on <html>
+  // Sync theme class on <html> and PWA theme-color meta tag
   useEffect(() => {
     const root = document.documentElement;
     if (isDark) {
       root.classList.add('dark');
     } else {
       root.classList.remove('dark');
+    }
+    const themeMeta = document.querySelector('meta[name="theme-color"]');
+    if (themeMeta) {
+      themeMeta.setAttribute('content', isDark ? '#070B10' : '#F8FAFC');
     }
     try {
       localStorage.setItem(KEYS.theme, isDark ? 'dark' : 'light');
@@ -325,6 +330,8 @@ export default function App() {
         onClearHistory={() => setHistory([])}
         t={t}
       />
+
+      <OfflineIndicator t={t} />
     </div>
   );
 }

@@ -53,6 +53,13 @@ export interface Translations {
   compareAmountLabel: string;
   expressionPlaceholder: string;
   keyboardHint: string;
+  installApp: string;
+  installIOS: string;
+  iosGuideTitle: string;
+  iosGuideStep1: string;
+  iosGuideStep2: string;
+  close: string;
+  offlineStatus: string;
 }
 
 export const DICTIONARY: Record<Language, Translations> = {
@@ -109,6 +116,13 @@ export const DICTIONARY: Record<Language, Translations> = {
     compareAmountLabel: 'Compare Base',
     expressionPlaceholder: 'Type expression...',
     keyboardHint: 'Keyboard ready · Enter to evaluate · Esc to clear',
+    installApp: 'Install App',
+    installIOS: 'Install',
+    iosGuideTitle: 'Install PrismCalc on iPhone / iPad',
+    iosGuideStep1: '1. Tap the Share button in Safari toolbar.',
+    iosGuideStep2: '2. Scroll down and tap Add to Home Screen.',
+    close: 'Close',
+    offlineStatus: 'Offline mode — Calculator and cached rates available',
   },
   bn: {
     appName: 'প্রিজমক্যালক',
@@ -163,5 +177,12 @@ export const DICTIONARY: Record<Language, Translations> = {
     compareAmountLabel: 'তুলনার ভিত্তি',
     expressionPlaceholder: 'সমীকরণ লিখুন...',
     keyboardHint: 'কীবোর্ড সক্রিয় · Enter চাপলে উত্তর · Esc চাপলে পরিষ্কার',
+    installApp: 'ইনস্টল করুন',
+    installIOS: 'ইনস্টল',
+    iosGuideTitle: 'iPhone / iPad-এ PrismCalc ইনস্টল করুন',
+    iosGuideStep1: '১. Safari টুলবারে Share বোতামে ট্যাপ করুন।',
+    iosGuideStep2: '২. নিচে স্ক্রল করে Add to Home Screen ট্যাপ করুন।',
+    close: 'বন্ধ করুন',
+    offlineStatus: 'অফলাইন মোড — ক্যালকুলেটর এবং সংরক্ষিত রেট সচল আছে',
   },
 };

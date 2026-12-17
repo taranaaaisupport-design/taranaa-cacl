@@ -1,6 +1,7 @@
 import React from 'react';
 import { Sun, Moon, Volume2, VolumeX, Languages } from 'lucide-react';
 import type { Language, Translations } from '../utils/i18n';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface HeaderProps {
   t: Translations;
@@ -39,6 +40,8 @@ export const Header: React.FC<HeaderProps> = ({
 
         {/* Utility Controls */}
         <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <PWAInstallButton t={t} />
+
           <button
             type="button"
             onClick={onToggleSound}
